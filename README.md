@@ -379,3 +379,8 @@ MIT
 ---
 
 *Built on [Coinbase x402 protocol](https://github.com/coinbase/x402) | Base Network | ERC-8004 | Model Context Protocol*
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/rplryan-x402-discovery-mcp).
+
